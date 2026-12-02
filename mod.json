@@ -1,0 +1,64 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "vouie.refimage",
+	"name": "RefImage",
+	"version": "v1.6.0",
+	"developer": "Vouie",
+	"description": "Import an image into the editor and trace over it.",
+	"tags": [
+		"editor",
+		"utility"
+	],
+	"dependencies": {
+		"geode.node-ids": ">=v1.24.0"
+	},
+	"resources": {
+		"sprites": [
+			"resources/*.png"
+		]
+	},
+	"settings": {
+		"toggle-key": {
+			"type": "keybind",
+			"name": "Show / Hide Image",
+			"description": "Keyboard shortcut in the editor to quickly show or hide the reference image.",
+			"default": "Ctrl+Alt+R",
+			"category": "editor"
+		},
+		"hide-in-playtest": {
+			"type": "bool",
+			"name": "Hide While Playtesting",
+			"description": "Hide the reference image while you playtest, so you see the level the way players will.",
+			"default": true
+		},
+		"default-opacity": {
+			"type": "int",
+			"name": "Default Opacity",
+			"description": "Opacity (in %) a newly imported image starts with.",
+			"default": 50,
+			"min": 0,
+			"max": 100,
+			"control": {
+				"arrows": true,
+				"arrow-step": 5,
+				"slider": true,
+				"slider-step": 5
+			}
+		},
+		"auto-update": {
+			"type": "bool",
+			"name": "Auto Update",
+			"description": "Check GitHub for a newer RefImage when the game starts, download it in the background, and ask you to restart.",
+			"default": true
+		}
+	},
+	"links": {
+		"source": "https://github.com/realvouie/Reference-Image"
+	}
+}
