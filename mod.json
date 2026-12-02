@@ -8,7 +8,7 @@
 	},
 	"id": "vouie.refimage",
 	"name": "RefImage",
-	"version": "v1.6.0",
+	"version": "v1.6.1",
 	"developer": "Vouie",
 	"description": "Import an image into the editor and trace over it.",
 	"tags": [
